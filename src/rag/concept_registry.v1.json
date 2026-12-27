@@ -1,0 +1,2363 @@
+{
+  "schema_version": 1,
+  "registry_version": "concept_registry.v1",
+  "created": "2026-12-27",
+  "entries": [
+    {
+      "concept_id": "labour_dismissal_compensation",
+      "law": "code_travail",
+      "canonical_ar": "التعويض عن الفصل",
+      "aliases": [
+        {
+          "text": "تعويض الطرد",
+          "language": "darija"
+        },
+        {
+          "text": "التعويض المستحق عن الطرد",
+          "language": "ar"
+        },
+        {
+          "text": "تعويض الفصل",
+          "language": "ar"
+        },
+        {
+          "text": "التعويض على الفصل",
+          "language": "ar"
+        },
+        {
+          "text": "indemnité de licenciement",
+          "language": "fr"
+        },
+        {
+          "text": "dismissal compensation",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "53"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "e65ada7a-8374-5c8b-93c0-87ec72fb04f6",
+          "article_number": "53",
+          "matched_phrase": "التعويض عن الفصل"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V001"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "labour_annual_leave",
+      "law": "code_travail",
+      "canonical_ar": "العطلة السنوية المؤدى عنها",
+      "aliases": [
+        {
+          "text": "الإجازة السنوية",
+          "language": "ar"
+        },
+        {
+          "text": "العطلة السنوية",
+          "language": "ar"
+        },
+        {
+          "text": "annual leave",
+          "language": "en"
+        },
+        {
+          "text": "congé annuel",
+          "language": "fr"
+        },
+        {
+          "text": "congé payé",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "238"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "fd6fba52-7eab-5400-90ea-8c30d6c0323a",
+          "article_number": "238",
+          "matched_phrase": "العطلة السنوية المؤدى عنها"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V002"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "labour_overtime",
+      "law": "code_travail",
+      "canonical_ar": "الساعات الإضافية",
+      "aliases": [
+        {
+          "text": "ساعات عمل إضافية",
+          "language": "ar"
+        },
+        {
+          "text": "ساعات إضافية",
+          "language": "ar"
+        },
+        {
+          "text": "sa3at zayda",
+          "language": "arabizi"
+        },
+        {
+          "text": "heures supplémentaires",
+          "language": "fr"
+        },
+        {
+          "text": "overtime",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "201"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "41671ffd-e40c-5ffa-bacf-cb0b94fdb096",
+          "article_number": "201",
+          "matched_phrase": "الساعات الإضافية"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V003"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "labour_fixed_term_contract",
+      "law": "code_travail",
+      "canonical_ar": "عقد الشغل محدد المدة",
+      "aliases": [
+        {
+          "text": "عقد العمل المؤقت",
+          "language": "ar"
+        },
+        {
+          "text": "عقد محدد المدة",
+          "language": "ar"
+        },
+        {
+          "text": "contrat à durée déterminée",
+          "language": "fr"
+        },
+        {
+          "text": "fixed-term contract",
+          "language": "en"
+        },
+        {
+          "text": "fixed term contract",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "16"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "eaf98d16-4731-5021-8fc1-26ea5e674e5e",
+          "article_number": "16",
+          "matched_phrase": "عقد الشغل محدد المدة"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V004"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "labour_minimum_wage",
+      "law": "code_travail",
+      "canonical_ar": "الحد الأدنى القانوني للأجر",
+      "aliases": [
+        {
+          "text": "الحد الأدنى للأجر",
+          "language": "ar"
+        },
+        {
+          "text": "الحد الأدنى للأجور",
+          "language": "ar"
+        },
+        {
+          "text": "minimum wage",
+          "language": "en"
+        },
+        {
+          "text": "salaire minimum",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "356"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "30159f77-c0c4-519d-815e-7fa5dc5615d8",
+          "article_number": "356",
+          "matched_phrase": "الحد الأدنى القانوني للأجر"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V005"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.333333,
+          "ndcg_at_5": 0.5,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.333333,
+          "ndcg_at_5": 0.5,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "labour_trial_period",
+      "law": "code_travail",
+      "canonical_ar": "فترة الاختبار",
+      "aliases": [
+        {
+          "text": "فترة التجربة",
+          "language": "ar"
+        },
+        {
+          "text": "مدة التجربة",
+          "language": "ar"
+        },
+        {
+          "text": "فترة تجريبية",
+          "language": "ar"
+        },
+        {
+          "text": "période d'essai",
+          "language": "fr"
+        },
+        {
+          "text": "probation period",
+          "language": "en"
+        },
+        {
+          "text": "trial period",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "13"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "a0276154-8a63-5449-8fe1-7705c80bddea",
+          "article_number": "13",
+          "matched_phrase": "فترة الاختبار"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V006"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_business_assets",
+      "law": "code_commerce",
+      "canonical_ar": "الصل التجاري",
+      "aliases": [
+        {
+          "text": "الأصل التجاري",
+          "language": "ar"
+        },
+        {
+          "text": "الأصول التجارية",
+          "language": "ar"
+        },
+        {
+          "text": "fonds de commerce",
+          "language": "fr"
+        },
+        {
+          "text": "goodwill",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "79"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "8737b555-d6c5-56e6-a858-6a3ec124c63c",
+          "article_number": "79",
+          "matched_phrase": "الصل التجاري"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V007"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_3_rate": 0.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.25,
+          "ndcg_at_5": 0.430677,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_3_rate": 0.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.25,
+          "ndcg_at_5": 0.430677,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_conciliation",
+      "law": "code_commerce",
+      "canonical_ar": "مسطرة المصالحة",
+      "aliases": [
+        {
+          "text": "محاولة التصالح",
+          "language": "ar"
+        },
+        {
+          "text": "مسطرة التصالح",
+          "language": "ar"
+        },
+        {
+          "text": "conciliation",
+          "language": "fr"
+        },
+        {
+          "text": "procédure de conciliation",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "551"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "42401e67-2f6b-5b09-b42a-93bd1ce09963",
+          "article_number": "551",
+          "matched_phrase": "مسطرة المصالحة"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V008"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_cessation_of_payments",
+      "law": "code_commerce",
+      "canonical_ar": "التوقف عن الدفع",
+      "aliases": [
+        {
+          "text": "العجز عن تسديد الديون",
+          "language": "ar"
+        },
+        {
+          "text": "عجز المقاولة عن تسديد ديونها",
+          "language": "ar"
+        },
+        {
+          "text": "ma b9atch t9ad tkhalles",
+          "language": "arabizi"
+        },
+        {
+          "text": "cessation de paiement",
+          "language": "fr"
+        },
+        {
+          "text": "cessation of payments",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "575"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "90dc1b5f-41bf-58e9-8848-97aaa4c99353",
+          "article_number": "575",
+          "matched_phrase": "التوقف عن الدفع"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V009"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_syndic",
+      "law": "code_commerce",
+      "canonical_ar": "السنديك",
+      "aliases": [
+        {
+          "text": "المسؤول القضائي",
+          "language": "ar"
+        },
+        {
+          "text": "syndic",
+          "language": "fr"
+        },
+        {
+          "text": "court-appointed trustee",
+          "language": "en"
+        },
+        {
+          "text": "insolvency trustee",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "569"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+          "article_number": "569",
+          "matched_phrase": "السنديك"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.500000 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V010"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.63093,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.36907
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_business_pledge",
+      "law": "code_commerce",
+      "canonical_ar": "رهن الصل التجاري",
+      "aliases": [
+        {
+          "text": "رهن أصول المقاولة",
+          "language": "ar"
+        },
+        {
+          "text": "رهن الأصل التجاري",
+          "language": "ar"
+        },
+        {
+          "text": "nantissement du fonds de commerce",
+          "language": "fr"
+        },
+        {
+          "text": "pledge of business assets",
+          "language": "en"
+        },
+        {
+          "text": "business assets pledge",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "107"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "c99f8079-403a-5d71-92f5-1b1e0614b72c",
+          "article_number": "107",
+          "matched_phrase": "رهن الصل التجاري"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: Hit@5 improved by 1 row(s) and MRR improved by 0.333333 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V011"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_3_rate": 0.0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0,
+          "context_precision_at_5": 0.0,
+          "provision_coverage_at_5": 0.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.333333,
+          "ndcg_at_5": 0.5,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.333333,
+          "ndcg_at_5": 0.5
+        }
+      }
+    },
+    {
+      "concept_id": "commerce_disqualification",
+      "law": "code_commerce",
+      "canonical_ar": "سقوط الهلية التجارية",
+      "aliases": [
+        {
+          "text": "سقوط الأهلية التجارية",
+          "language": "ar"
+        },
+        {
+          "text": "فقدان الأهلية التجارية",
+          "language": "ar"
+        },
+        {
+          "text": "disqualification commerciale",
+          "language": "fr"
+        },
+        {
+          "text": "commercial disqualification",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "745"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "1b41bcba-3498-5438-9891-a73c666c7615",
+          "article_number": "745",
+          "matched_phrase": "سقوط الهلية التجارية"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V012"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.63093,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": -1,
+          "hit_at_1_rate": -1.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": -0.5,
+          "ndcg_at_5": -0.36907
+        }
+      }
+    },
+    {
+      "concept_id": "banking_public_funds",
+      "law": "banking_law",
+      "canonical_ar": "الأموال المتلقاة من الجمهور",
+      "aliases": [
+        {
+          "text": "الأموال المستلمة من العملاء",
+          "language": "ar"
+        },
+        {
+          "text": "الفلوس اللي كيتسلمو من الناس",
+          "language": "darija"
+        },
+        {
+          "text": "funds received from the public",
+          "language": "en"
+        },
+        {
+          "text": "fonds reçus du public",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "2"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "3013a727-ca2a-50ca-b042-e0e1da21f167",
+          "article_number": "2",
+          "matched_phrase": "الأموال المتلقاة من الجمهور"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V013"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "banking_account_agreement",
+      "law": "banking_law",
+      "canonical_ar": "اتفاقية الحساب",
+      "aliases": [
+        {
+          "text": "اتفاقية فتح الحساب",
+          "language": "ar"
+        },
+        {
+          "text": "عقد مكتوب مع البنك",
+          "language": "ar"
+        },
+        {
+          "text": "convention de compte",
+          "language": "fr"
+        },
+        {
+          "text": "account agreement",
+          "language": "en"
+        },
+        {
+          "text": "written account agreement",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "151"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "216d39a6-3a06-52d5-abef-a57dd286eda2",
+          "article_number": "151",
+          "matched_phrase": "اتفاقية الحساب"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V014"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "banking_credit_rating_agencies",
+      "law": "banking_law",
+      "canonical_ar": "وكالات التنقيط",
+      "aliases": [
+        {
+          "text": "شركات تقييم الائتمان",
+          "language": "ar"
+        },
+        {
+          "text": "وكالات تقييم الائتمان",
+          "language": "ar"
+        },
+        {
+          "text": "agences de scoring",
+          "language": "fr"
+        },
+        {
+          "text": "scoring agencies",
+          "language": "en"
+        },
+        {
+          "text": "credit rating agencies",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "180"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "1efa19c7-1639-57a1-9d09-b5b7ccd9a922",
+          "article_number": "180",
+          "matched_phrase": "وكالات التنقيط"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V015"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.553146,
+          "context_precision_at_5": 0.4,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.553146,
+          "context_precision_at_5": 0.4,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "banking_withdrawal_of_accreditation",
+      "law": "banking_law",
+      "canonical_ar": "سحب الاعتماد",
+      "aliases": [
+        {
+          "text": "إلغاء الترخيص",
+          "language": "ar"
+        },
+        {
+          "text": "سحب الترخيص",
+          "language": "ar"
+        },
+        {
+          "text": "retrait de l'agrément",
+          "language": "fr"
+        },
+        {
+          "text": "withdrawal of accreditation",
+          "language": "en"
+        },
+        {
+          "text": "withdrawal of license",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "52"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "1567c37b-a0c2-5fb7-a05d-5ea0d0be0f62",
+          "article_number": "52",
+          "matched_phrase": "سحب الاعتماد"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V016"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "banking_deposit_guarantee",
+      "law": "banking_law",
+      "canonical_ar": "ضمان الودائع",
+      "aliases": [
+        {
+          "text": "تأمين الودائع",
+          "language": "ar"
+        },
+        {
+          "text": "deposit guarantee",
+          "language": "en"
+        },
+        {
+          "text": "deposit insurance",
+          "language": "en"
+        },
+        {
+          "text": "garantie des dépôts",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "132"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "611c98ff-9c55-5416-aa02-9ac8c395b50e",
+          "article_number": "132",
+          "matched_phrase": "ضمان الودائع"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.500000 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V017"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.63093,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.36907
+        }
+      }
+    },
+    {
+      "concept_id": "banking_payment_institutions",
+      "law": "banking_law",
+      "canonical_ar": "مؤسسات الأداء",
+      "aliases": [
+        {
+          "text": "شركات خدمات الدفع",
+          "language": "ar"
+        },
+        {
+          "text": "payment institutions",
+          "language": "en"
+        },
+        {
+          "text": "établissements de paiement",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "11"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "47d3cfed-ef5a-52e1-9344-fd5e67515887",
+          "article_number": "11",
+          "matched_phrase": "مؤسسات الأداء"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V018"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "data_right_of_access",
+      "law": "data_protection_law",
+      "canonical_ar": "الحق في الولوج",
+      "aliases": [
+        {
+          "text": "حق الاطلاع على المعطيات",
+          "language": "ar"
+        },
+        {
+          "text": "الحق في الاطلاع",
+          "language": "ar"
+        },
+        {
+          "text": "المعطيات اللي كيتحفظو عليا",
+          "language": "darija"
+        },
+        {
+          "text": "right of access",
+          "language": "en"
+        },
+        {
+          "text": "droit d'accès",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "7"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "83b1d7ba-42a1-5850-b51c-667d7db5e5c9",
+          "article_number": "7",
+          "matched_phrase": "الحق في الولوج"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.750000 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V019"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_3_rate": 0.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.25,
+          "ndcg_at_5": 0.430677,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.75,
+          "ndcg_at_5": 0.569323
+        }
+      }
+    },
+    {
+      "concept_id": "data_right_to_object",
+      "law": "data_protection_law",
+      "canonical_ar": "الحق في التعرض",
+      "aliases": [
+        {
+          "text": "الحق في الاعتراض",
+          "language": "ar"
+        },
+        {
+          "text": "الاعتراض على استعمال المعطيات",
+          "language": "ar"
+        },
+        {
+          "text": "l7a9 n3ared",
+          "language": "arabizi"
+        },
+        {
+          "text": "right to object",
+          "language": "en"
+        },
+        {
+          "text": "droit d'opposition",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "9"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "b5d5ac71-6f2e-568a-b7a2-b280a26bbdf2",
+          "article_number": "9",
+          "matched_phrase": "الحق في التعرض"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V020"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "data_sensitive_data",
+      "law": "data_protection_law",
+      "canonical_ar": "المعطيات الحساسة",
+      "aliases": [
+        {
+          "text": "المعلومات الحساسة",
+          "language": "ar"
+        },
+        {
+          "text": "المعطيات الصحية",
+          "language": "ar"
+        },
+        {
+          "text": "données sensibles",
+          "language": "fr"
+        },
+        {
+          "text": "données de santé",
+          "language": "fr"
+        },
+        {
+          "text": "sensitive data",
+          "language": "en"
+        },
+        {
+          "text": "health data",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "21"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "95ab5c96-2bb5-5c13-9671-dce6b021b9d4",
+          "article_number": "21",
+          "matched_phrase": "المعطيات الحساسة"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V021"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "data_transfer",
+      "law": "data_protection_law",
+      "canonical_ar": "نقل معطيات ذات طابع شخصي",
+      "aliases": [
+        {
+          "text": "إرسال المعطيات الشخصية",
+          "language": "ar"
+        },
+        {
+          "text": "نقل المعطيات الشخصية",
+          "language": "ar"
+        },
+        {
+          "text": "transfer personal data",
+          "language": "en"
+        },
+        {
+          "text": "transférer les données personnelles",
+          "language": "fr"
+        },
+        {
+          "text": "transfert de données personnelles",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "43"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "be2d9752-cc07-5194-ae09-8ced649e62f8",
+          "article_number": "43",
+          "matched_phrase": "نقل معطيات ذات طابع شخصي"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V022"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "data_prior_declaration",
+      "law": "data_protection_law",
+      "canonical_ar": "التصريح المسبق",
+      "aliases": [
+        {
+          "text": "الإشعار المسبق",
+          "language": "ar"
+        },
+        {
+          "text": "إشعار اللجنة الوطنية",
+          "language": "ar"
+        },
+        {
+          "text": "prior declaration",
+          "language": "en"
+        },
+        {
+          "text": "déclaration préalable",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "13"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "433f5ba1-c68e-582d-a2fd-07d39f8e05c1",
+          "article_number": "13",
+          "matched_phrase": "التصريح المسبق"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V023"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "data_security_measures",
+      "law": "data_protection_law",
+      "canonical_ar": "الإجراءات التقنية والتنظيمية",
+      "aliases": [
+        {
+          "text": "التدابير الأمنية",
+          "language": "ar"
+        },
+        {
+          "text": "تدابير أمنية",
+          "language": "ar"
+        },
+        {
+          "text": "تدابير الأمن",
+          "language": "ar"
+        },
+        {
+          "text": "security measures",
+          "language": "en"
+        },
+        {
+          "text": "mesures de sécurité",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "23"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "a7997038-5a2c-5f5e-9594-aa77d8538278",
+          "article_number": "23",
+          "matched_phrase": "الإجراءات التقنية والتنظيمية"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V024"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "admin_general_principles",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "المبادئ العامة",
+      "aliases": [
+        {
+          "text": "القواعد الأساسية",
+          "language": "ar"
+        },
+        {
+          "text": "المبادئ الأساسية",
+          "language": "ar"
+        },
+        {
+          "text": "general principles",
+          "language": "en"
+        },
+        {
+          "text": "principes généraux",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "4"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "9e1c4f1b-3137-5048-bb12-d3ffe294b59d",
+          "article_number": "4",
+          "matched_phrase": "المبادئ العامة"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.800000 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V025"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_3_rate": 0.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.2,
+          "ndcg_at_5": 0.131205,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.33916,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.8,
+          "ndcg_at_5": 0.207955
+        }
+      }
+    },
+    {
+      "concept_id": "admin_receipt",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "وصل",
+      "aliases": [
+        {
+          "text": "إيصال إيداع",
+          "language": "ar"
+        },
+        {
+          "text": "إيصال الطلب",
+          "language": "ar"
+        },
+        {
+          "text": "wsel l-id3",
+          "language": "arabizi"
+        },
+        {
+          "text": "wsel",
+          "language": "arabizi"
+        },
+        {
+          "text": "receipt",
+          "language": "en"
+        },
+        {
+          "text": "récépissé",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "10"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "ad49155b-341d-52a7-8e0a-d6cfc91d3c5e",
+          "article_number": "10",
+          "matched_phrase": "وصل"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.666667 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V026"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.333333,
+          "ndcg_at_5": 0.5,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.666667,
+          "ndcg_at_5": 0.5
+        }
+      }
+    },
+    {
+      "concept_id": "admin_tacit_approval",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "بمثابة موافقة",
+      "aliases": [
+        {
+          "text": "موافقة ضمنية",
+          "language": "ar"
+        },
+        {
+          "text": "موافقة صامتة",
+          "language": "ar"
+        },
+        {
+          "text": "accord tacite",
+          "language": "fr"
+        },
+        {
+          "text": "tacit approval",
+          "language": "en"
+        }
+      ],
+      "source_articles": [
+        "19"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "42f17c9e-00bd-52e1-9b6d-ff97ded86992",
+          "article_number": "19",
+          "matched_phrase": "بمثابة موافقة"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V027"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "admin_processing_deadline",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "أجل لمعالجة الطلبات",
+      "aliases": [
+        {
+          "text": "أقصى أجل لمعالجة الطلب",
+          "language": "ar"
+        },
+        {
+          "text": "maximum period for processing",
+          "language": "en"
+        },
+        {
+          "text": "maximum processing period",
+          "language": "en"
+        },
+        {
+          "text": "délai maximal de traitement",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "16"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "53428436-effc-5cc6-b687-10145fd7ac0d",
+          "article_number": "16",
+          "matched_phrase": "أجل لمعالجة الطلبات"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V028"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "admin_electronic_platforms",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "المنصات الإلكترونية",
+      "aliases": [
+        {
+          "text": "الخدمات الإلكترونية",
+          "language": "ar"
+        },
+        {
+          "text": "electronic platforms",
+          "language": "en"
+        },
+        {
+          "text": "plateformes électroniques",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "30"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "b90f3acc-a32b-51ec-a960-17bc963e0c9c",
+          "article_number": "30",
+          "matched_phrase": "المنصات الإلكترونية"
+        }
+      ],
+      "status": "candidate",
+      "decision": {
+        "reason": "Neutral: no Hit@5 or MRR improvement on triggered vocabulary rows; kept as candidate.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V029"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        }
+      }
+    },
+    {
+      "concept_id": "admin_motivation",
+      "law": "administrative_procedures_law",
+      "canonical_ar": "تعليل قراراتها الإدارية",
+      "aliases": [
+        {
+          "text": "توضيح أسباب الرفض",
+          "language": "ar"
+        },
+        {
+          "text": "بيان أسباب الرفض",
+          "language": "ar"
+        },
+        {
+          "text": "تعليل القرار السلبي",
+          "language": "ar"
+        },
+        {
+          "text": "reasoned decision",
+          "language": "en"
+        },
+        {
+          "text": "motivation de la décision",
+          "language": "fr"
+        }
+      ],
+      "source_articles": [
+        "18"
+      ],
+      "evidence": [
+        {
+          "chunk_id": "edfcf2d2-ba9a-599b-8be0-a893dad7ae80",
+          "article_number": "18",
+          "matched_phrase": "تعليل قراراتها الإدارية"
+        }
+      ],
+      "status": "approved",
+      "decision": {
+        "reason": "Approved: MRR improved by 0.500000 with no Hit@5 regression.",
+        "evaluated_on": "2026-12-26",
+        "triggered_query_ids": [
+          "V030"
+        ],
+        "baseline": {
+          "queries": 1,
+          "hit_at_1": 0,
+          "hit_at_1_rate": 0.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.63093,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "expanded": {
+          "queries": 1,
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 1,
+          "hit_at_3_rate": 1.0,
+          "hit_at_5": 1,
+          "hit_at_5_rate": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "context_precision_at_5": 0.2,
+          "provision_coverage_at_5": 1.0
+        },
+        "deltas": {
+          "hit_at_1": 1,
+          "hit_at_1_rate": 1.0,
+          "hit_at_3": 0,
+          "hit_at_5": 0,
+          "hit_at_5_rate": 0.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.36907
+        }
+      }
+    }
+  ]
+}

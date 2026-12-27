@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "graph_version": "concept_graph.v1",
+  "created": "2026-12-27",
+  "source_registry_version": "concept_registry.v1",
+  "nodes": [
+    {
+      "concept_id": "labour_dismissal_compensation",
+      "law": "code_travail",
+      "source_articles": [
+        "53"
+      ]
+    },
+    {
+      "concept_id": "labour_annual_leave",
+      "law": "code_travail",
+      "source_articles": [
+        "238"
+      ]
+    },
+    {
+      "concept_id": "labour_overtime",
+      "law": "code_travail",
+      "source_articles": [
+        "201"
+      ]
+    },
+    {
+      "concept_id": "labour_fixed_term_contract",
+      "law": "code_travail",
+      "source_articles": [
+        "16"
+      ]
+    },
+    {
+      "concept_id": "labour_minimum_wage",
+      "law": "code_travail",
+      "source_articles": [
+        "356"
+      ]
+    },
+    {
+      "concept_id": "labour_trial_period",
+      "law": "code_travail",
+      "source_articles": [
+        "13"
+      ]
+    },
+    {
+      "concept_id": "commerce_business_assets",
+      "law": "code_commerce",
+      "source_articles": [
+        "79"
+      ]
+    },
+    {
+      "concept_id": "commerce_conciliation",
+      "law": "code_commerce",
+      "source_articles": [
+        "551"
+      ]
+    },
+    {
+      "concept_id": "commerce_cessation_of_payments",
+      "law": "code_commerce",
+      "source_articles": [
+        "575"
+      ]
+    },
+    {
+      "concept_id": "commerce_syndic",
+      "law": "code_commerce",
+      "source_articles": [
+        "569"
+      ]
+    },
+    {
+      "concept_id": "commerce_business_pledge",
+      "law": "code_commerce",
+      "source_articles": [
+        "107"
+      ]
+    },
+    {
+      "concept_id": "commerce_disqualification",
+      "law": "code_commerce",
+      "source_articles": [
+        "745"
+      ]
+    },
+    {
+      "concept_id": "banking_public_funds",
+      "law": "banking_law",
+      "source_articles": [
+        "2"
+      ]
+    },
+    {
+      "concept_id": "banking_account_agreement",
+      "law": "banking_law",
+      "source_articles": [
+        "151"
+      ]
+    },
+    {
+      "concept_id": "banking_credit_rating_agencies",
+      "law": "banking_law",
+      "source_articles": [
+        "180"
+      ]
+    },
+    {
+      "concept_id": "banking_withdrawal_of_accreditation",
+      "law": "banking_law",
+      "source_articles": [
+        "52"
+      ]
+    },
+    {
+      "concept_id": "banking_deposit_guarantee",
+      "law": "banking_law",
+      "source_articles": [
+        "132"
+      ]
+    },
+    {
+      "concept_id": "banking_payment_institutions",
+      "law": "banking_law",
+      "source_articles": [
+        "11"
+      ]
+    },
+    {
+      "concept_id": "data_right_of_access",
+      "law": "data_protection_law",
+      "source_articles": [
+        "7"
+      ]
+    },
+    {
+      "concept_id": "data_right_to_object",
+      "law": "data_protection_law",
+      "source_articles": [
+        "9"
+      ]
+    },
+    {
+      "concept_id": "data_sensitive_data",
+      "law": "data_protection_law",
+      "source_articles": [
+        "21"
+      ]
+    },
+    {
+      "concept_id": "data_transfer",
+      "law": "data_protection_law",
+      "source_articles": [
+        "43"
+      ]
+    },
+    {
+      "concept_id": "data_prior_declaration",
+      "law": "data_protection_law",
+      "source_articles": [
+        "13"
+      ]
+    },
+    {
+      "concept_id": "data_security_measures",
+      "law": "data_protection_law",
+      "source_articles": [
+        "23"
+      ]
+    },
+    {
+      "concept_id": "admin_general_principles",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "4"
+      ]
+    },
+    {
+      "concept_id": "admin_receipt",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "10"
+      ]
+    },
+    {
+      "concept_id": "admin_tacit_approval",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "19"
+      ]
+    },
+    {
+      "concept_id": "admin_processing_deadline",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "16"
+      ]
+    },
+    {
+      "concept_id": "admin_electronic_platforms",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "30"
+      ]
+    },
+    {
+      "concept_id": "admin_motivation",
+      "law": "administrative_procedures_law",
+      "source_articles": [
+        "18"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source_concept_id": "commerce_cessation_of_payments",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "575",
+      "target_article": "556",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "90dc1b5f-41bf-58e9-8848-97aaa4c99353",
+        "phrase": "المادة 556"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "594",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المادة 594"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "595",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المادة 595"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "596",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد 596 و597 و599"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "597",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد 596 و597 و599"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "599",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد 596 و597 و599"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "601",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد من 601 إلى 605"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "602",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد من 601 إلى 605"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "603",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد من 601 إلى 605"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "604",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد من 601 إلى 605"
+      }
+    },
+    {
+      "source_concept_id": "commerce_syndic",
+      "target_concept_id": null,
+      "law": "code_commerce",
+      "source_article": "569",
+      "target_article": "605",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "6cb5dc5c-f4f9-57ad-923a-901bbf1a13b3",
+        "phrase": "المواد من 601 إلى 605"
+      }
+    },
+    {
+      "source_concept_id": "banking_public_funds",
+      "target_concept_id": "banking_payment_institutions",
+      "law": "banking_law",
+      "source_article": "2",
+      "target_article": "11",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "3013a727-ca2a-50ca-b042-e0e1da21f167",
+        "phrase": "المادة 11"
+      }
+    },
+    {
+      "source_concept_id": "banking_public_funds",
+      "target_concept_id": null,
+      "law": "banking_law",
+      "source_article": "2",
+      "target_article": "16",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "3013a727-ca2a-50ca-b042-e0e1da21f167",
+        "phrase": "المادة 16"
+      }
+    },
+    {
+      "source_concept_id": "banking_withdrawal_of_accreditation",
+      "target_concept_id": null,
+      "law": "banking_law",
+      "source_article": "52",
+      "target_article": "51",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "1567c37b-a0c2-5fb7-a05d-5ea0d0be0f62",
+        "phrase": "المادة 51"
+      }
+    },
+    {
+      "source_concept_id": "banking_withdrawal_of_accreditation",
+      "target_concept_id": null,
+      "law": "banking_law",
+      "source_article": "52",
+      "target_article": "178",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "1567c37b-a0c2-5fb7-a05d-5ea0d0be0f62",
+        "phrase": "المادة 178"
+      }
+    },
+    {
+      "source_concept_id": "banking_deposit_guarantee",
+      "target_concept_id": null,
+      "law": "banking_law",
+      "source_article": "132",
+      "target_article": "67",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "611c98ff-9c55-5416-aa02-9ac8c395b50e",
+        "phrase": "المادتين 67 و128"
+      }
+    },
+    {
+      "source_concept_id": "banking_deposit_guarantee",
+      "target_concept_id": null,
+      "law": "banking_law",
+      "source_article": "132",
+      "target_article": "128",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "611c98ff-9c55-5416-aa02-9ac8c395b50e",
+        "phrase": "المادتين 67 و128"
+      }
+    },
+    {
+      "source_concept_id": "data_prior_declaration",
+      "target_concept_id": null,
+      "law": "data_protection_law",
+      "source_article": "13",
+      "target_article": "12",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "433f5ba1-c68e-582d-a2fd-07d39f8e05c1",
+        "phrase": "المادة 12"
+      }
+    },
+    {
+      "source_concept_id": "admin_receipt",
+      "target_concept_id": "admin_general_principles",
+      "law": "administrative_procedures_law",
+      "source_article": "10",
+      "target_article": "4",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "ad49155b-341d-52a7-8e0a-d6cfc91d3c5e",
+        "phrase": "المادة 4"
+      }
+    },
+    {
+      "source_concept_id": "admin_tacit_approval",
+      "target_concept_id": "admin_processing_deadline",
+      "law": "administrative_procedures_law",
+      "source_article": "19",
+      "target_article": "16",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "42f17c9e-00bd-52e1-9b6d-ff97ded86992",
+        "phrase": "المادة 16"
+      }
+    },
+    {
+      "source_concept_id": "admin_processing_deadline",
+      "target_concept_id": null,
+      "law": "administrative_procedures_law",
+      "source_article": "16",
+      "target_article": "6",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "53428436-effc-5cc6-b687-10145fd7ac0d",
+        "phrase": "المادتين 6 و10"
+      }
+    },
+    {
+      "source_concept_id": "admin_processing_deadline",
+      "target_concept_id": "admin_receipt",
+      "law": "administrative_procedures_law",
+      "source_article": "16",
+      "target_article": "10",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "53428436-effc-5cc6-b687-10145fd7ac0d",
+        "phrase": "المادتين 6 و10"
+      }
+    },
+    {
+      "source_concept_id": "admin_electronic_platforms",
+      "target_concept_id": null,
+      "law": "administrative_procedures_law",
+      "source_article": "30",
+      "target_article": "13",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "b90f3acc-a32b-51ec-a960-17bc963e0c9c",
+        "phrase": "المادة 13"
+      }
+    },
+    {
+      "source_concept_id": "admin_motivation",
+      "target_concept_id": null,
+      "law": "administrative_procedures_law",
+      "source_article": "18",
+      "target_article": "2",
+      "relation": "explicit_article_reference",
+      "evidence": {
+        "chunk_id": "edfcf2d2-ba9a-599b-8be0-a893dad7ae80",
+        "phrase": "المادة 2"
+      }
+    }
+  ],
+  "summary": {
+    "concepts": 30,
+    "provision_references": 24,
+    "concept_edges": 4
+  }
+}

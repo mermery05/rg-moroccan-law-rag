@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Grounded answers from official Moroccan legal texts, with citations and the original Arabic provisions.">
+  <title>Moroccan Legal Assistant</title>
+  <link rel="stylesheet" href="/static/app.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <p class="brand-eyebrow" data-i18n="eyebrow">Official Moroccan legal texts</p>
+        <h1 data-i18n="appTitle">Moroccan Legal Assistant</h1>
+        <p class="brand-description" data-i18n="appDescription">
+          Ask about Moroccan legislation — labour, commerce, banking, personal data protection, and administrative procedures — and receive answers grounded in the official Arabic texts, with citations.
+        </p>
+      </div>
+      <div class="header-side">
+        <div class="language-switcher" role="group" aria-labelledby="uiLanguageLabel">
+          <span class="language-switcher-label" id="uiLanguageLabel" data-i18n="uiLanguageLabel">Interface</span>
+          <div class="language-options">
+            <button type="button" class="lang-button" data-ui-lang="en" lang="en" aria-pressed="false">English</button>
+            <button type="button" class="lang-button" data-ui-lang="fr" lang="fr" aria-pressed="false">Français</button>
+            <button type="button" class="lang-button" data-ui-lang="ar" lang="ar" aria-pressed="false">العربية</button>
+          </div>
+        </div>
+        <p class="privacy-note" data-i18n="privacyNote">Your question is sent only to this legal assistant service.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell main" tabindex="-1">
+    <section class="question-panel" aria-labelledby="questionHeading">
+      <h2 id="questionHeading" class="visually-hidden" data-i18n="questionHeading">Ask a legal question</h2>
+      <form id="askForm" class="ask-form" novalidate>
+        <label class="field-label" for="questionInput" data-i18n="questionLabel">Your legal question</label>
+        <textarea
+          id="questionInput"
+          class="question-input"
+          name="question"
+          rows="5"
+          maxlength="1000"
+          dir="auto"
+          autocomplete="off"
+          spellcheck="true"
+          enterkeyhint="send"
+          required
+          placeholder="Ask about Moroccan law — for example: What is the legal deadline for paying wages?"
+          data-i18n-placeholder="questionPlaceholder"
+        ></textarea>
+        <div class="perspective-field">
+          <label class="field-label perspective-label" for="perspectiveSelect" data-i18n="perspectiveLabel">Asking as (optional)</label>
+          <select id="perspectiveSelect" class="perspective-select" name="user_perspective">
+            <option value="" data-i18n="perspectiveNone">No perspective</option>
+            <option value="employee" data-i18n="perspectiveEmployee">Employee</option>
+            <option value="employer" data-i18n="perspectiveEmployer">Employer</option>
+            <option value="consumer" data-i18n="perspectiveConsumer">Consumer</option>
+            <option value="business_owner" data-i18n="perspectiveBusinessOwner">Business owner</option>
+            <option value="tenant" data-i18n="perspectiveTenant">Tenant</option>
+            <option value="landlord" data-i18n="perspectiveLandlord">Landlord</option>
+            <option value="borrower" data-i18n="perspectiveBorrower">Borrower</option>
+            <option value="bank_customer" data-i18n="perspectiveBankCustomer">Bank customer</option>
+            <option value="data_subject" data-i18n="perspectiveDataSubject">Data subject</option>
+            <option value="citizen" data-i18n="perspectiveCitizen">Citizen</option>
+            <option value="administrative_user" data-i18n="perspectiveAdministrativeUser">Administrative user</option>
+            <option value="other" data-i18n="perspectiveOther">Other</option>
+          </select>
+        </div>
+        <div class="query-toolbar">
+          <p class="language-note">
+            <span class="language-note-mark" aria-hidden="true">ع</span>
+            <span data-i18n="languageNote">Ask in Arabic, Darija, French, or English. The answer language is detected automatically.</span>
+          </p>
+          <p class="char-count" id="charCount" aria-live="polite">0 / 1000</p>
+        </div>
+        <div class="question-actions">
+          <button type="submit" id="submitButton" class="submit-button">
+            <span data-i18n="submit">Ask the assistant</span>
+          </button>
+          <p class="keyboard-note" data-i18n="keyboardNote">Ctrl + Enter also submits.</p>
+        </div>
+      </form>
+      <p id="formError" class="form-error" role="alert" hidden></p>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="resultsHeading" tabindex="-1" hidden>
+      <h2 id="resultsHeading" class="results-heading" data-i18n="resultsHeading">Answer</h2>
+
+      <div id="emptyState" class="empty-state">
+        <p class="empty-title" data-i18n="emptyTitle">Answers appear here, with their sources.</p>
+        <p class="empty-text" data-i18n="emptyText">
+          The assistant cites the article and law it relied on and shows the official Arabic wording without translation or paraphrasing.
+        </p>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite" hidden>
+        <span class="status-mark" aria-hidden="true"></span>
+        <span class="status-copy">
+          <span id="statusText" class="status-text"></span>
+          <span id="elapsed" class="status-elapsed" hidden></span>
+        </span>
+      </div>
+
+      <div id="errorPanel" class="error-panel" role="alert" hidden>
+        <h3 class="error-title" data-i18n="errorTitle">The question could not be answered</h3>
+        <p id="errorMessage" class="error-message"></p>
+        <p id="errorDetail" class="error-detail" hidden></p>
+        <div class="error-actions">
+          <button type="button" id="retryButton" class="retry-button" data-action="retry" data-i18n="retry" hidden>
+            Try this question again
+          </button>
+        </div>
+      </div>
+
+      <article id="answerBlock" class="answer-block" aria-labelledby="answerHeading" hidden>
+        <h3 id="answerHeading" class="visually-hidden" data-i18n="answerHeading">Assistant answer</h3>
+        <div class="answer-question">
+          <p class="answer-question-label" data-i18n="yourQuestion">Your question</p>
+          <p id="questionEcho" class="answer-question-text" dir="auto"></p>
+        </div>
+        <div class="answer-body">
+          <p id="answerText" class="answer-text"></p>
+        </div>
+        <dl class="response-meta">
+          <div class="meta-item">
+            <dt data-i18n="metaLanguage">Answer language</dt>
+            <dd id="metaLanguage"></dd>
+          </div>
+          <div class="meta-item">
+            <dt data-i18n="metaLatency">Response time</dt>
+            <dd id="metaLatency"></dd>
+          </div>
+          <div class="meta-item">
+            <dt data-i18n="metaConfidence">Confidence</dt>
+            <dd id="metaConfidence"></dd>
+          </div>
+        </dl>
+      </article>
+
+      <section id="citationsSection" class="citations-section" aria-labelledby="citationsHeading" hidden>
+        <h3 id="citationsHeading" class="citations-title" data-i18n="citationsHeading">Sources</h3>
+        <ul id="citationList" class="citation-list"></ul>
+      </section>
+
+      <details id="excerptSection" class="excerpt" hidden>
+        <summary class="excerpt-summary">
+          <span data-i18n="excerptSummary">Official Arabic excerpt</span>
+        </summary>
+        <div class="excerpt-body">
+          <p class="excerpt-note" data-i18n="excerptNote">
+            Original official text, reproduced exactly as indexed. It is not translated or rewritten.
+          </p>
+          <pre id="excerptText" class="excerpt-text" dir="rtl" lang="ar"></pre>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p data-i18n="footerDisclaimer">
+        This assistant provides information grounded in official Moroccan legal texts. It does not replace advice from a qualified lawyer.
+      </p>
+    </div>
+  </footer>
+
+  <script src="/static/app.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runtime artifacts
+data/raw/
+data/extracted/
+data/chunks/
+data/.cache/
+data/profiles/
+data/qalam_backups/
+data/qalam_final_chunks/
+data/qalam_staging/
+data/qdrant_storage/
+data/qdrant_temp/
+
+# Local Qdrant binary and runtime files
+tools/qdrant/qdrant.exe
+tools/qdrant/qdrant.zip
+tools/qdrant/config.yaml
+tools/qdrant/logs/
+tools/qdrant/snapshots/
+.qdrant-initialized
+tools/qdrant/.qdrant-initialized
+
+# Generated evaluation output (reports live in evaluation/)
+retrieval_mvp_results.json
+evaluation/runs/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

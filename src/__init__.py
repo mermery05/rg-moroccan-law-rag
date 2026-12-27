@@ -1,0 +1,1 @@
+"""Moroccan law RAG application."""

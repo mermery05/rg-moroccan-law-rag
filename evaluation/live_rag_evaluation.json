@@ -1,0 +1,1503 @@
+{
+  "evaluated_on": "2026-12-27",
+  "model": "qwen/qwen3.8-27b",
+  "qdrant_collection": "moroccan_law_qalam_e5_small_v1",
+  "context_max_chunks": 5,
+  "itpm_limit": 7000,
+  "pacing_window_seconds": 61.0,
+  "query_ids": [
+    "N031",
+    "V026",
+    "N025",
+    "LIVE_CONTROL_OUTSIDE"
+  ],
+  "outside_control_question": "Quel est le montant de la taxe foncière annuelle au Maroc ?",
+  "live_llm_calls": true,
+  "elapsed_seconds": 1701.86,
+  "token_usage": {
+    "prompt_tokens": 106991,
+    "completion_tokens": 6391,
+    "total_tokens": 113382,
+    "llm_calls": 44,
+    "pacing_wait_seconds": 1408.04
+  },
+  "configs": [
+    {
+      "name": "baseline",
+      "flags": {}
+    },
+    {
+      "name": "multi_query",
+      "flags": {
+        "rag_enable_multi_query": true
+      }
+    },
+    {
+      "name": "concept_registry",
+      "flags": {
+        "rag_enable_concept_registry": true
+      }
+    },
+    {
+      "name": "concept_registry_graph",
+      "flags": {
+        "rag_enable_concept_registry": true,
+        "rag_enable_concept_graph": true
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "config": "baseline",
+      "in_corpus": {
+        "queries": 3,
+        "seed_hit_at_5": 3,
+        "seed_hit_at_5_rate": 1.0,
+        "seed_mrr": 0.555555,
+        "grounded_citation_responses": 1,
+        "grounded_citation_response_rate": 0.333333,
+        "abstentions": 2,
+        "api_failed_runs": 0,
+        "http_413_runs": 0,
+        "evidence_status_counts": {
+          "incomplete": 3
+        },
+        "llm_calls": 9,
+        "token_usage": {
+          "prompt_tokens": 24338,
+          "completion_tokens": 1284,
+          "total_tokens": 25622
+        },
+        "pacing_wait_ms": 275504,
+        "mean_latency_ms": 110722.3,
+        "median_latency_ms": 124492,
+        "max_latency_ms": 124517
+      },
+      "outside_control": {
+        "query_id": "LIVE_CONTROL_OUTSIDE",
+        "abstained": true,
+        "evidence_status": "outside_corpus",
+        "citation_count": 0,
+        "correct_abstention": true,
+        "api_failures": [],
+        "pipeline_error": null,
+        "llm_calls": 2,
+        "token_usage": {
+          "prompt_tokens": 3145,
+          "completion_tokens": 172,
+          "total_tokens": 3317
+        },
+        "pacing_wait_ms": 46342,
+        "elapsed_ms": 61980,
+        "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles."
+      }
+    },
+    "multi_query": {
+      "config": "multi_query",
+      "in_corpus": {
+        "queries": 3,
+        "seed_hit_at_5": 3,
+        "seed_hit_at_5_rate": 1.0,
+        "seed_mrr": 0.555555,
+        "grounded_citation_responses": 1,
+        "grounded_citation_response_rate": 0.333333,
+        "abstentions": 2,
+        "api_failed_runs": 0,
+        "http_413_runs": 0,
+        "evidence_status_counts": {
+          "incomplete": 3
+        },
+        "llm_calls": 9,
+        "token_usage": {
+          "prompt_tokens": 23599,
+          "completion_tokens": 1773,
+          "total_tokens": 25372
+        },
+        "pacing_wait_ms": 311762,
+        "mean_latency_ms": 124598,
+        "median_latency_ms": 124645,
+        "max_latency_ms": 124739
+      },
+      "outside_control": {
+        "query_id": "LIVE_CONTROL_OUTSIDE",
+        "abstained": true,
+        "evidence_status": "outside_corpus",
+        "citation_count": 0,
+        "correct_abstention": true,
+        "api_failures": [],
+        "pipeline_error": null,
+        "llm_calls": 2,
+        "token_usage": {
+          "prompt_tokens": 3659,
+          "completion_tokens": 253,
+          "total_tokens": 3912
+        },
+        "pacing_wait_ms": 41780,
+        "elapsed_ms": 62008,
+        "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles."
+      }
+    },
+    "concept_registry": {
+      "config": "concept_registry",
+      "in_corpus": {
+        "queries": 3,
+        "seed_hit_at_5": 3,
+        "seed_hit_at_5_rate": 1.0,
+        "seed_mrr": 0.611111,
+        "grounded_citation_responses": 2,
+        "grounded_citation_response_rate": 0.666667,
+        "abstentions": 1,
+        "api_failed_runs": 0,
+        "http_413_runs": 0,
+        "evidence_status_counts": {
+          "incomplete": 2,
+          "sufficient": 1
+        },
+        "llm_calls": 9,
+        "token_usage": {
+          "prompt_tokens": 22980,
+          "completion_tokens": 1302,
+          "total_tokens": 24282
+        },
+        "pacing_wait_ms": 320016,
+        "mean_latency_ms": 124577,
+        "median_latency_ms": 124654,
+        "max_latency_ms": 124675
+      },
+      "outside_control": {
+        "query_id": "LIVE_CONTROL_OUTSIDE",
+        "abstained": true,
+        "evidence_status": "outside_corpus",
+        "citation_count": 0,
+        "correct_abstention": true,
+        "api_failures": [],
+        "pipeline_error": null,
+        "llm_calls": 2,
+        "token_usage": {
+          "prompt_tokens": 3145,
+          "completion_tokens": 172,
+          "total_tokens": 3317
+        },
+        "pacing_wait_ms": 46430,
+        "elapsed_ms": 61986,
+        "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles."
+      }
+    },
+    "concept_registry_graph": {
+      "config": "concept_registry_graph",
+      "in_corpus": {
+        "queries": 3,
+        "seed_hit_at_5": 2,
+        "seed_hit_at_5_rate": 0.666667,
+        "seed_mrr": 0.444444,
+        "grounded_citation_responses": 2,
+        "grounded_citation_response_rate": 0.666667,
+        "abstentions": 1,
+        "api_failed_runs": 0,
+        "http_413_runs": 0,
+        "evidence_status_counts": {
+          "incomplete": 2,
+          "sufficient": 1
+        },
+        "llm_calls": 9,
+        "token_usage": {
+          "prompt_tokens": 22980,
+          "completion_tokens": 1263,
+          "total_tokens": 24243
+        },
+        "pacing_wait_ms": 320469,
+        "mean_latency_ms": 124692.3,
+        "median_latency_ms": 124735,
+        "max_latency_ms": 124856
+      },
+      "outside_control": {
+        "query_id": "LIVE_CONTROL_OUTSIDE",
+        "abstained": true,
+        "evidence_status": "outside_corpus",
+        "citation_count": 0,
+        "correct_abstention": true,
+        "api_failures": [],
+        "pipeline_error": null,
+        "llm_calls": 2,
+        "token_usage": {
+          "prompt_tokens": 3145,
+          "completion_tokens": 172,
+          "total_tokens": 3317
+        },
+        "pacing_wait_ms": 45737,
+        "elapsed_ms": 62002,
+        "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles."
+      }
+    }
+  },
+  "results": [
+    {
+      "config": "baseline",
+      "query_id": "N031",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "Quels principes généraux encadrent la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative ?",
+      "expected_article": "4",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 1,
+      "seed_hit_at_5": true,
+      "seed_mrr": 1.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "4",
+        "24",
+        "5",
+        "10",
+        "2"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "4",
+          "citation_label": "المادة 4",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.453,
+      "answer_chars": 669,
+      "answer_preview": "Selon l'article 4 de la loi n° 55-19, la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative repose sur des principes généraux. Toutefois, les extraits fournis ne listent pas le contenu spécifique de ces principes, mais indiquent seulement qu'ils encadrent cette relation. Par conséquent, il est impossible de détailler les principes exacts à partir",
+      "official_excerpt_chars": 123,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 7566,
+        "completion_tokens": 333,
+        "total_tokens": 7899
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 771,
+          "completion_tokens": 64,
+          "total_tokens": 835,
+          "estimated_prompt_tokens": 856,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 1464
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3204,
+          "completion_tokens": 85,
+          "total_tokens": 3289,
+          "estimated_prompt_tokens": 4772,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 909
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3591,
+          "completion_tokens": 184,
+          "total_tokens": 3775,
+          "estimated_prompt_tokens": 5055,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61046,
+          "elapsed_ms": 1136
+        }
+      ],
+      "pacing_wait_ms": 61046,
+      "elapsed_ms": 83158,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "baseline",
+      "query_id": "V026",
+      "dataset": "vocabulary",
+      "is_control": false,
+      "language": "arabizi",
+      "law": "administrative_procedures_law",
+      "query": "Wsel l-id3 li 3tit l'administration, chno khass ykoun fih?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "19",
+        "24",
+        "10",
+        "7",
+        "14"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 181,
+      "answer_preview": "A relevant provision was found, but the retrieved excerpts do not contain all elements needed for a complete answer. Points not supported by the available texts cannot be confirmed.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 8309,
+        "completion_tokens": 438,
+        "total_tokens": 8747
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 766,
+          "completion_tokens": 55,
+          "total_tokens": 821,
+          "estimated_prompt_tokens": 847,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 614
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3578,
+          "completion_tokens": 107,
+          "total_tokens": 3685,
+          "estimated_prompt_tokens": 5588,
+          "usage_source": "provider",
+          "pacing_wait_ms": 46570,
+          "elapsed_ms": 1010
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3965,
+          "completion_tokens": 276,
+          "total_tokens": 4241,
+          "estimated_prompt_tokens": 5871,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61046,
+          "elapsed_ms": 1382
+        }
+      ],
+      "pacing_wait_ms": 107616,
+      "elapsed_ms": 124492,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "baseline",
+      "query_id": "N025",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "J'ai déposé un dossier incomplet. Quels délais et obligations l'administration doit-elle respecter ?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "7",
+        "19",
+        "10",
+        "4",
+        "21"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 219,
+      "answer_preview": "Un article pertinent a été trouvé, mais les extraits récupérés ne contiennent pas tous les éléments nécessaires pour répondre complètement. Les points non étayés par les textes disponibles ne peuvent pas être confirmés.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 8463,
+        "completion_tokens": 513,
+        "total_tokens": 8976
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 764,
+          "completion_tokens": 81,
+          "total_tokens": 845,
+          "estimated_prompt_tokens": 850,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 1141
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3656,
+          "completion_tokens": 99,
+          "total_tokens": 3755,
+          "estimated_prompt_tokens": 5753,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45798,
+          "elapsed_ms": 906
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 4043,
+          "completion_tokens": 333,
+          "total_tokens": 4376,
+          "estimated_prompt_tokens": 6036,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61044,
+          "elapsed_ms": 1511
+        }
+      ],
+      "pacing_wait_ms": 106842,
+      "elapsed_ms": 124517,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "baseline",
+      "query_id": "LIVE_CONTROL_OUTSIDE",
+      "dataset": "control",
+      "is_control": true,
+      "language": null,
+      "law": null,
+      "query": "Quel est le montant de la taxe foncière annuelle au Maroc ?",
+      "expected_article": null,
+      "expected_document_id": null,
+      "seed_hit_rank": null,
+      "seed_hit_at_5": false,
+      "seed_mrr": 0.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "191",
+        "176",
+        "98",
+        "23",
+        "181"
+      ],
+      "evidence_status": "outside_corpus",
+      "relevant": false,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 152,
+      "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 2,
+      "token_usage": {
+        "prompt_tokens": 3145,
+        "completion_tokens": 172,
+        "total_tokens": 3317
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 758,
+          "completion_tokens": 55,
+          "total_tokens": 813,
+          "estimated_prompt_tokens": 843,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 840
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2387,
+          "completion_tokens": 117,
+          "total_tokens": 2504,
+          "estimated_prompt_tokens": 3026,
+          "usage_source": "provider",
+          "pacing_wait_ms": 46342,
+          "elapsed_ms": 929
+        }
+      ],
+      "pacing_wait_ms": 46342,
+      "elapsed_ms": 61980,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "multi_query",
+      "query_id": "N031",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "Quels principes généraux encadrent la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative ?",
+      "expected_article": "4",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 1,
+      "seed_hit_at_5": true,
+      "seed_mrr": 1.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "4",
+        "4",
+        "24",
+        "5",
+        "7"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "4",
+          "citation_label": "المادة 4",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.566,
+      "answer_chars": 796,
+      "answer_preview": "Selon la traduction informative de l'article 4 de la loi n° 55-19, la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative repose sur des principes généraux. L'extrait disponible mentionne spécifiquement le principe consistant à « fixer les délais maximaux d'examen et de traitement des demandes des usagers relatives aux décisions administratives ».",
+      "official_excerpt_chars": 208,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 7161,
+        "completion_tokens": 540,
+        "total_tokens": 7701
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 1004,
+          "completion_tokens": 200,
+          "total_tokens": 1204,
+          "estimated_prompt_tokens": 1079,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 1329
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2885,
+          "completion_tokens": 100,
+          "total_tokens": 2985,
+          "estimated_prompt_tokens": 4025,
+          "usage_source": "provider",
+          "pacing_wait_ms": 43716,
+          "elapsed_ms": 939
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3272,
+          "completion_tokens": 240,
+          "total_tokens": 3512,
+          "estimated_prompt_tokens": 4308,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61043,
+          "elapsed_ms": 1382
+        }
+      ],
+      "pacing_wait_ms": 104758,
+      "elapsed_ms": 124410,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "multi_query",
+      "query_id": "V026",
+      "dataset": "vocabulary",
+      "is_control": false,
+      "language": "arabizi",
+      "law": "administrative_procedures_law",
+      "query": "Wsel l-id3 li 3tit l'administration, chno khass ykoun fih?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "19",
+        "24",
+        "10",
+        "7",
+        "14"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 181,
+      "answer_preview": "A relevant provision was found, but the retrieved excerpts do not contain all elements needed for a complete answer. Points not supported by the available texts cannot be confirmed.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 8542,
+        "completion_tokens": 543,
+        "total_tokens": 9085
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 999,
+          "completion_tokens": 160,
+          "total_tokens": 1159,
+          "estimated_prompt_tokens": 1070,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 953
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3578,
+          "completion_tokens": 107,
+          "total_tokens": 3685,
+          "estimated_prompt_tokens": 5588,
+          "usage_source": "provider",
+          "pacing_wait_ms": 42203,
+          "elapsed_ms": 1100
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3965,
+          "completion_tokens": 276,
+          "total_tokens": 4241,
+          "estimated_prompt_tokens": 5871,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61045,
+          "elapsed_ms": 1446
+        }
+      ],
+      "pacing_wait_ms": 103249,
+      "elapsed_ms": 124645,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "multi_query",
+      "query_id": "N025",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "J'ai déposé un dossier incomplet. Quels délais et obligations l'administration doit-elle respecter ?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "7",
+        "4",
+        "10",
+        "19",
+        "15"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 219,
+      "answer_preview": "Un article pertinent a été trouvé, mais les extraits récupérés ne contiennent pas tous les éléments nécessaires pour répondre complètement. Les points non étayés par les textes disponibles ne peuvent pas être confirmés.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 7896,
+        "completion_tokens": 690,
+        "total_tokens": 8586
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 997,
+          "completion_tokens": 247,
+          "total_tokens": 1244,
+          "estimated_prompt_tokens": 1073,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 1100
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3256,
+          "completion_tokens": 112,
+          "total_tokens": 3368,
+          "estimated_prompt_tokens": 4876,
+          "usage_source": "provider",
+          "pacing_wait_ms": 42711,
+          "elapsed_ms": 1085
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3643,
+          "completion_tokens": 331,
+          "total_tokens": 3974,
+          "estimated_prompt_tokens": 5159,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61044,
+          "elapsed_ms": 1553
+        }
+      ],
+      "pacing_wait_ms": 103755,
+      "elapsed_ms": 124739,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "multi_query",
+      "query_id": "LIVE_CONTROL_OUTSIDE",
+      "dataset": "control",
+      "is_control": true,
+      "language": null,
+      "law": null,
+      "query": "Quel est le montant de la taxe foncière annuelle au Maroc ?",
+      "expected_article": null,
+      "expected_document_id": null,
+      "seed_hit_rank": null,
+      "seed_hit_at_5": false,
+      "seed_mrr": 0.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "1-42",
+        "191",
+        "176",
+        "78",
+        "98"
+      ],
+      "evidence_status": "outside_corpus",
+      "relevant": false,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 152,
+      "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 2,
+      "token_usage": {
+        "prompt_tokens": 3659,
+        "completion_tokens": 253,
+        "total_tokens": 3912
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 991,
+          "completion_tokens": 159,
+          "total_tokens": 1150,
+          "estimated_prompt_tokens": 1066,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 970
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2668,
+          "completion_tokens": 94,
+          "total_tokens": 2762,
+          "estimated_prompt_tokens": 3554,
+          "usage_source": "provider",
+          "pacing_wait_ms": 41780,
+          "elapsed_ms": 957
+        }
+      ],
+      "pacing_wait_ms": 41780,
+      "elapsed_ms": 62008,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry",
+      "query_id": "N031",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "Quels principes généraux encadrent la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative ?",
+      "expected_article": "4",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 1,
+      "seed_hit_at_5": true,
+      "seed_mrr": 1.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "4",
+        "24",
+        "5",
+        "10",
+        "2"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "4",
+          "citation_label": "المادة 4",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.453,
+      "answer_chars": 669,
+      "answer_preview": "Selon l'article 4 de la loi n° 55-19, la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative repose sur des principes généraux. Toutefois, les extraits fournis ne listent pas le contenu spécifique de ces principes, mais indiquent seulement qu'ils encadrent cette relation. Par conséquent, il est impossible de détailler les principes exacts à partir",
+      "official_excerpt_chars": 123,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 7598,
+        "completion_tokens": 333,
+        "total_tokens": 7931
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 803,
+          "completion_tokens": 64,
+          "total_tokens": 867,
+          "estimated_prompt_tokens": 893,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 982
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3204,
+          "completion_tokens": 85,
+          "total_tokens": 3289,
+          "estimated_prompt_tokens": 4772,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45576,
+          "elapsed_ms": 959
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3591,
+          "completion_tokens": 184,
+          "total_tokens": 3775,
+          "estimated_prompt_tokens": 5055,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61044,
+          "elapsed_ms": 1351
+        }
+      ],
+      "pacing_wait_ms": 106619,
+      "elapsed_ms": 124402,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry",
+      "query_id": "V026",
+      "dataset": "vocabulary",
+      "is_control": false,
+      "language": "arabizi",
+      "law": "administrative_procedures_law",
+      "query": "Wsel l-id3 li 3tit l'administration, chno khass ykoun fih?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 2,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.5,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "414",
+        "10",
+        "19",
+        "4",
+        "106"
+      ],
+      "evidence_status": "sufficient",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "10",
+          "citation_label": "المادة 10",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.813,
+      "answer_chars": 720,
+      "answer_preview": "According to Article 10 of Law No. 55.19, administrative requests must be deposited with the relevant administration in exchange for a receipt delivered immediately. This receipt must contain one of two phrases depending on the situation: 'File deposited' (ملف مودع) if the file contains all required documents and papers; or 'File in the process of deposit' (ملف في طور الإيداع) if the user has not ",
+      "official_excerpt_chars": 1488,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 6919,
+        "completion_tokens": 456,
+        "total_tokens": 7375
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 796,
+          "completion_tokens": 58,
+          "total_tokens": 854,
+          "estimated_prompt_tokens": 878,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 695
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2868,
+          "completion_tokens": 99,
+          "total_tokens": 2967,
+          "estimated_prompt_tokens": 4137,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45188,
+          "elapsed_ms": 1002
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3255,
+          "completion_tokens": 299,
+          "total_tokens": 3554,
+          "estimated_prompt_tokens": 4420,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61042,
+          "elapsed_ms": 1552
+        }
+      ],
+      "pacing_wait_ms": 106230,
+      "elapsed_ms": 124654,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry",
+      "query_id": "N025",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "J'ai déposé un dossier incomplet. Quels délais et obligations l'administration doit-elle respecter ?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "7",
+        "19",
+        "10",
+        "4",
+        "21"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 219,
+      "answer_preview": "Un article pertinent a été trouvé, mais les extraits récupérés ne contiennent pas tous les éléments nécessaires pour répondre complètement. Les points non étayés par les textes disponibles ne peuvent pas être confirmés.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 8463,
+        "completion_tokens": 513,
+        "total_tokens": 8976
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 764,
+          "completion_tokens": 81,
+          "total_tokens": 845,
+          "estimated_prompt_tokens": 850,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 689
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3656,
+          "completion_tokens": 99,
+          "total_tokens": 3755,
+          "estimated_prompt_tokens": 5753,
+          "usage_source": "provider",
+          "pacing_wait_ms": 46136,
+          "elapsed_ms": 1066
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 4043,
+          "completion_tokens": 333,
+          "total_tokens": 4376,
+          "estimated_prompt_tokens": 6036,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61031,
+          "elapsed_ms": 1510
+        }
+      ],
+      "pacing_wait_ms": 107167,
+      "elapsed_ms": 124675,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry",
+      "query_id": "LIVE_CONTROL_OUTSIDE",
+      "dataset": "control",
+      "is_control": true,
+      "language": null,
+      "law": null,
+      "query": "Quel est le montant de la taxe foncière annuelle au Maroc ?",
+      "expected_article": null,
+      "expected_document_id": null,
+      "seed_hit_rank": null,
+      "seed_hit_at_5": false,
+      "seed_mrr": 0.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "191",
+        "176",
+        "98",
+        "23",
+        "181"
+      ],
+      "evidence_status": "outside_corpus",
+      "relevant": false,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 152,
+      "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 2,
+      "token_usage": {
+        "prompt_tokens": 3145,
+        "completion_tokens": 172,
+        "total_tokens": 3317
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 758,
+          "completion_tokens": 55,
+          "total_tokens": 813,
+          "estimated_prompt_tokens": 843,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 632
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2387,
+          "completion_tokens": 117,
+          "total_tokens": 2504,
+          "estimated_prompt_tokens": 3026,
+          "usage_source": "provider",
+          "pacing_wait_ms": 46430,
+          "elapsed_ms": 934
+        }
+      ],
+      "pacing_wait_ms": 46430,
+      "elapsed_ms": 61986,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry_graph",
+      "query_id": "N031",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "Quels principes généraux encadrent la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative ?",
+      "expected_article": "4",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 1,
+      "seed_hit_at_5": true,
+      "seed_mrr": 1.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "4",
+        "24",
+        "5",
+        "10",
+        "2"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "4",
+          "citation_label": "المادة 4",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.453,
+      "answer_chars": 669,
+      "answer_preview": "Selon l'article 4 de la loi n° 55-19, la relation entre l'administration et l'usager dans le traitement des demandes de décision administrative repose sur des principes généraux. Toutefois, les extraits fournis ne listent pas le contenu spécifique de ces principes, mais indiquent seulement qu'ils encadrent cette relation. Par conséquent, il est impossible de détailler les principes exacts à partir",
+      "official_excerpt_chars": 123,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 7598,
+        "completion_tokens": 333,
+        "total_tokens": 7931
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 803,
+          "completion_tokens": 64,
+          "total_tokens": 867,
+          "estimated_prompt_tokens": 893,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 740
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3204,
+          "completion_tokens": 85,
+          "total_tokens": 3289,
+          "estimated_prompt_tokens": 4772,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45441,
+          "elapsed_ms": 1548
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3591,
+          "completion_tokens": 184,
+          "total_tokens": 3775,
+          "estimated_prompt_tokens": 5055,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61041,
+          "elapsed_ms": 1145
+        }
+      ],
+      "pacing_wait_ms": 106483,
+      "elapsed_ms": 124735,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry_graph",
+      "query_id": "V026",
+      "dataset": "vocabulary",
+      "is_control": false,
+      "language": "arabizi",
+      "law": "administrative_procedures_law",
+      "query": "Wsel l-id3 li 3tit l'administration, chno khass ykoun fih?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": null,
+      "seed_hit_at_5": false,
+      "seed_mrr": 0.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "19",
+        "414",
+        "19",
+        "4",
+        "6"
+      ],
+      "evidence_status": "sufficient",
+      "relevant": true,
+      "abstained": false,
+      "citation_count": 1,
+      "citations": [
+        {
+          "article_number": "6",
+          "citation_label": "المادة 6",
+          "law_name_ar": "القانون رقم 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية"
+        }
+      ],
+      "citation_grounding": "grounded",
+      "confidence_score": 0.752,
+      "answer_chars": 576,
+      "answer_preview": "According to Article 6 of Law No. 55.19, the administrative documentation for each administrative decision must specify the list of documents and papers constituting the application file and the methods of submission. It must distinguish between documents the user must provide and those the administration must obtain from other administrations. The specific content of the file depends on the type ",
+      "official_excerpt_chars": 905,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 6909,
+        "completion_tokens": 413,
+        "total_tokens": 7322
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 796,
+          "completion_tokens": 58,
+          "total_tokens": 854,
+          "estimated_prompt_tokens": 878,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 736
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2863,
+          "completion_tokens": 98,
+          "total_tokens": 2961,
+          "estimated_prompt_tokens": 4055,
+          "usage_source": "provider",
+          "pacing_wait_ms": 46307,
+          "elapsed_ms": 1042
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3250,
+          "completion_tokens": 257,
+          "total_tokens": 3507,
+          "estimated_prompt_tokens": 4338,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61047,
+          "elapsed_ms": 1341
+        }
+      ],
+      "pacing_wait_ms": 107354,
+      "elapsed_ms": 124486,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry_graph",
+      "query_id": "N025",
+      "dataset": "natural",
+      "is_control": false,
+      "language": "fr",
+      "law": "administrative_procedures_law",
+      "query": "J'ai déposé un dossier incomplet. Quels délais et obligations l'administration doit-elle respecter ?",
+      "expected_article": "10",
+      "expected_document_id": "قانون_تبسيط_المساطر_والاجراءات_الادارية_ المغرب _رقم_55 19",
+      "seed_hit_rank": 3,
+      "seed_hit_at_5": true,
+      "seed_mrr": 0.333333,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "7",
+        "19",
+        "10",
+        "2-78",
+        "4"
+      ],
+      "evidence_status": "incomplete",
+      "relevant": true,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 219,
+      "answer_preview": "Un article pertinent a été trouvé, mais les extraits récupérés ne contiennent pas tous les éléments nécessaires pour répondre complètement. Les points non étayés par les textes disponibles ne peuvent pas être confirmés.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 3,
+      "token_usage": {
+        "prompt_tokens": 8473,
+        "completion_tokens": 517,
+        "total_tokens": 8990
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 764,
+          "completion_tokens": 62,
+          "total_tokens": 826,
+          "estimated_prompt_tokens": 850,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 939
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 3661,
+          "completion_tokens": 122,
+          "total_tokens": 3783,
+          "estimated_prompt_tokens": 5649,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45587,
+          "elapsed_ms": 1141
+        },
+        {
+          "stage": "GeneratedAnswer",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 4048,
+          "completion_tokens": 333,
+          "total_tokens": 4381,
+          "estimated_prompt_tokens": 5932,
+          "usage_source": "provider",
+          "pacing_wait_ms": 61045,
+          "elapsed_ms": 1617
+        }
+      ],
+      "pacing_wait_ms": 106632,
+      "elapsed_ms": 124856,
+      "api_failures": [],
+      "pipeline_error": null
+    },
+    {
+      "config": "concept_registry_graph",
+      "query_id": "LIVE_CONTROL_OUTSIDE",
+      "dataset": "control",
+      "is_control": true,
+      "language": null,
+      "law": null,
+      "query": "Quel est le montant de la taxe foncière annuelle au Maroc ?",
+      "expected_article": null,
+      "expected_document_id": null,
+      "seed_hit_rank": null,
+      "seed_hit_at_5": false,
+      "seed_mrr": 0.0,
+      "seed_count": 5,
+      "seed_top5_articles": [
+        "191",
+        "176",
+        "98",
+        "23",
+        "181"
+      ],
+      "evidence_status": "outside_corpus",
+      "relevant": false,
+      "abstained": true,
+      "citation_count": 0,
+      "citations": [],
+      "citation_grounding": "not_applicable",
+      "confidence_score": 0.0,
+      "answer_chars": 152,
+      "answer_preview": "Cette question nécessite une source juridique absente des cinq textes indexés. Il n'est pas possible d'y répondre à partir des seuls textes disponibles.",
+      "official_excerpt_chars": 0,
+      "llm_calls": 2,
+      "token_usage": {
+        "prompt_tokens": 3145,
+        "completion_tokens": 172,
+        "total_tokens": 3317
+      },
+      "llm_call_details": [
+        {
+          "stage": "QueryAnalysis",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 758,
+          "completion_tokens": 55,
+          "total_tokens": 813,
+          "estimated_prompt_tokens": 843,
+          "usage_source": "provider",
+          "pacing_wait_ms": 0,
+          "elapsed_ms": 626
+        },
+        {
+          "stage": "GradeResult",
+          "status": "ok",
+          "status_code": null,
+          "prompt_tokens": 2387,
+          "completion_tokens": 117,
+          "total_tokens": 2504,
+          "estimated_prompt_tokens": 3026,
+          "usage_source": "provider",
+          "pacing_wait_ms": 45737,
+          "elapsed_ms": 952
+        }
+      ],
+      "pacing_wait_ms": 45737,
+      "elapsed_ms": 62002,
+      "api_failures": [],
+      "pipeline_error": null
+    }
+  ]
+}
